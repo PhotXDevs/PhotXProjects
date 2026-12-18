@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --gray: #999999;
+  --border: #000000;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.header {
+  width: 100%;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand,
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--white);
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.header-logo {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.header-label {
+  color: var(--gray);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+main {
+  width: 100%;
+  max-width: 800px;
+  padding: 0 24px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 0 75px;
+}
+
+.app-icon {
+  width: 90px;
+  height: 90px;
+  display: block;
+  margin: auto;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+.hero h1 {
+  font-size: 49px;
+  font-weight: 900;
+  margin-top: 19px;
+  letter-spacing: -2px;
+}
+
+.tagline {
+  color: #aaaaaa;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.hero-info {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 23px 0;
+}
+
+.hero-info span {
+  border: 1px solid var(--border);
+  padding: 6px 11px;
+  border-radius: 4px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #aaaaaa;
+}
+
+.download-btn {
+  width: 100%;
+  max-width: 300px;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto;
+  padding: 13px 20px;
+  background: var(--white);
+  color: var(--black);
+  border: 1px solid var(--white);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.download-btn:hover {
+  background: var(--black);
+  color: var(--white);
+}
+
+.download-btn:active {
+  transform: scale(0.97);
+}
+
+.download-arrow {
+  font-size: 20px;
+}
+
+.download-note {
+  margin-top: 15px;
+  color: #777777;
+  font-size: 12px;
+}
+
+.section {
+  padding: 38px 0;
+  border-top: 1px solid var(--border);
+}
+
+.section h2 {
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #aaaaaa;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.feature-number {
+  color: #777777;
+  font-size: 14px;
+  font-weight: bold;
+  min-width: 25px;
+}
+
+.feature h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.feature p {
+  color: var(--gray);
+  font-size: 13px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.info-row span {
+  color: var(--gray);
+}
+
+.info-row strong {
+  color: var(--white);
+}
+
+.install-list p {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 0;
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+.install-list span {
+  color: var(--white);
+  font-weight: bold;
+}
+
+.bottom-download {
+  text-align: center;
+  padding: 45px 0;
+  border-top: 1px solid var(--border);
+}
+
+.bottom-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.bottom-download h2 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.bottom-download p {
+  color: var(--gray);
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  border-top: 1px solid var(--border);
+}
+
+.footer-brand {
+  justify-content: center;
+  font-size: 24px;
+}
+
+.footer-brand img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+footer p {
+  color: var(--gray);
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.footer-line {
+  width: 100%;
+  max-width: 250px;
+  height: 1px;
+  background: var(--border);
+  margin: 23px auto;
+}
+
+footer .copyright {
+  font-size: 11px;
+  color: #666666;
+}
+
+@media (max-width: 500px) {
+  .header {
+    padding: 18px 20px;
+  }
+
+  .header-label {
+    font-size: 8px;
+  }
+
+  .hero {
+    padding: 75px 0 65px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .tagline {
+    font-size: 13px;
+  }
+
+  main {
+    padding: 0 20px;
+  }
+
+  .section h2 {
+    font-size: 21px;
+  }
+}
